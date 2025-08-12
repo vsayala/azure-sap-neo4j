@@ -1,0 +1,10 @@
+# MongoDB to Delta Pipeline for Azure Databricks
+# Core dependencies for Databricks notebooks
+
+# MongoDB
+pymongo==4.6.0
+
+# Note: PySpark and Delta are available in Databricks environment
+# No need to install them separately
+
+
